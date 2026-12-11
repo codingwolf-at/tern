@@ -9,13 +9,12 @@ Developer work is spread across pull requests, reviews, CI runs, issue trackers 
 > [!NOTE]
 > Tern is an actively developed personal side project. APIs, UI and architecture are still evolving.
 
-<!--
-Screenshots: add PNGs to docs/images/ and uncomment.
-
 <p align="center">
-  <img src="docs/images/panel.png" width="360" alt="Tern's menu bar panel">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/panel-dark.png">
+    <img src="docs/images/panel-light.png" width="340" alt="Tern's menu bar panel with sample data. Two items need you: a reviewer responded on a pull request, with Open PR and Open in Plane buttons, and Claude finished a task. Below, two pull requests wait on CI and a reviewer, and Claude is working on another item.">
+  </picture>
 </p>
--->
 
 ## Why Tern
 
@@ -42,18 +41,6 @@ A new commit on a pull request you're reviewing, a CI run starting, an agent rea
 - **Transition-based alerts.** Tern decides whether a change is worth surfacing by comparing it against what you were last shown, and marks genuinely new items in the panel.
 - **Meeting awareness.** A meeting from a calendar you classified becomes a candidate for *Needs you* 15 minutes before it starts, ranked with your work on one scale, with a Join action when the event carries a call link.
 - **Integrations.** GitHub (through the `gh` CLI), Plane, Claude Code hooks, and macOS Calendar (read-only).
-
-## Screenshots
-
-<!--
-<p align="center">
-  <img src="docs/images/needs-you.png" width="360" alt="Needs you section">
-  &nbsp;
-  <img src="docs/images/contexts.png" width="360" alt="Personal and Professional contexts">
-</p>
--->
-
-*Screenshots coming soon.*
 
 ## The core model
 
